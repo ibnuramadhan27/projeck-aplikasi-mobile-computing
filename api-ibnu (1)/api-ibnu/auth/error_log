@@ -1,0 +1,16 @@
+[21-Jan-2026 23:53:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_ends_with() in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php on line 17
+[21-Jan-2026 23:56:44 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_ends_with() in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php on line 17
+[22-Jan-2026 00:02:32 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_ends_with() in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php on line 17
+[22-Jan-2026 00:02:42 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to undefined function str_ends_with() in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/bere9277/public_html/ibnu.bersama.cloud/api-ibnu/auth/register.php on line 17
